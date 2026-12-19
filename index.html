@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Broke Compass</title>
+<meta name="claude:search" content="Broke Compass is a backpacking trip planner styled like a 2010s travel blog, with wood grain, polaroids and a Lobster logo. Enter dates, a budget and the countries you want, and it compares them or strings them into one route, with airfare, logistics, a day-by-day itinerary, monthly weather, crowd levels, hidden gems and where to spend your money. Covers 25 backpacker countries, and Claude can research others. Companion to Advisory Airlines.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;600&family=Permanent+Marker&display=swap">
+<style>
+/* 2012 travel blog: wood desk, white paper column, teal and orange, polaroids. One light look in both themes. */
+:root{color-scheme:light;--ink:#3b2f26;--mut:#6b5b4d;--teal:#12727a;--deep:#0c4a50;--or:#e2622a;--ord:#b5440f;--line:#ddd0bb;--kraft:#f3e8d2;--paper:#fffdf8;--ok:#3f7a1f}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:repeating-linear-gradient(90deg,#0002 0 2px,transparent 2px 148px),repeating-linear-gradient(91deg,#ffffff0a 0 3px,transparent 3px 17px),#6f4a2e;color:var(--ink);font:16px/1.6 "Open Sans",Verdana,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lobster,Georgia,cursive;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,50px);color:var(--deep)}h2{font-size:clamp(27px,3.2vw,36px);color:var(--deep)}
+h3{font:600 20px/1.25 Oswald,"Arial Narrow",sans-serif;margin:0}p{margin:.6em 0;max-width:68ch}a{color:var(--ord)}
+button,input,select{font:inherit;font-size:16px;min-height:44px;border-radius:5px;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #f5b700;outline-offset:2px}.mu{color:var(--mut);font-size:14px}
+.wrap{max-width:1180px;margin:0 auto;background:var(--paper);box-shadow:0 0 24px #0009}
+.glo{background:linear-gradient(#f58a4b,#e2622a 50%,#d2531c 51%,#c74a14);border:1px solid #9c3709;color:#fff;font-weight:700;padding:0 18px;text-shadow:0 -1px #8a2f06;box-shadow:inset 0 1px #ffc9a8,0 2px 3px #0004;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;min-height:44px}.glo:hover{filter:brightness(1.07)}.glo.t{background:linear-gradient(#2a98a1,#12727a 50%,#0e646b 51%,#0c5a61);border-color:#084147;box-shadow:inset 0 1px #8fd6db,0 2px 3px #0004;text-shadow:0 -1px #063a3f}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}@media(max-width:560px){.lg3{display:none}}</style></head><body><div class="wrap">
+
+<style>
+.hd{position:relative;background:#f7b267;overflow:hidden}.hd svg{display:block;width:100%;height:clamp(250px,27vw,320px)}
+.logo{position:absolute;left:max(4vw,20px);top:clamp(18px,3vw,38px)}.logo b{display:block;font:400 clamp(44px,6.6vw,76px)/.95 Lobster,Georgia,cursive;color:#fff;text-shadow:0 3px 0 #8c3a10,0 6px 12px #0005;transform:rotate(-3deg);transform-origin:left}.logo span{display:inline-block;margin-top:14px;background:#3b2f26;color:#fff;font:400 16px/1.3 "Permanent Marker",cursive;padding:4px 12px;transform:rotate(-1.5deg)}
+.nav{display:flex;overflow-x:auto;background:linear-gradient(#4b3524,#33231a);border-block:1px solid #20140d;box-shadow:inset 0 1px #7d5d43;position:sticky;top:0;z-index:5}.nav a{flex:none;color:#fdf2df;text-decoration:none;font:500 17px/1 Oswald,sans-serif;padding:16px;border-right:1px solid #20140d}.nav a:hover{background:var(--or)}
+@media(max-width:700px){.nav{position:static}.logo span{font-size:14px}}
+</style>
+<header class="hd"><svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A backpacker on a ridge at sunset beside a wooden signpost">
+<defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="#1f8f95"/><stop offset=".5" stop-color="#f6c179"/><stop offset="1" stop-color="#f08a4b"/></linearGradient></defs>
+<rect width="1200" height="320" fill="url(#sk)"/><circle cx="905" cy="172" r="52" fill="#fff0c2"/>
+<path d="M0 205 130 130 210 178 330 92 450 190 560 140 690 205 820 120 930 188 1060 108 1200 190V320H0Z" fill="#c98b6b"/><path d="m330 92 46 38-26-4-18 14-20-18-14 6zM1060 108l44 26-24-2-18 12-22-14z" fill="#fbe6cf"/>
+<path d="M0 248C150 190 260 240 400 214s250 30 400 4 280-26 400 10V320H0Z" fill="#8a5a48"/>
+<path d="M0 290C200 236 330 284 520 262s240 2 330 8 240-22 350-6V320H0Z" fill="#3b2f26"/>
+<g fill="#2c2019"><path d="m60 284 16-62 16 62zM98 284l12-46 12 46zM1090 272l16-66 16 66zM1130 276l12-48 12 48zM1050 274l10-38 10 38z"/></g>
+<g transform="translate(520 158)" fill="#20150f"><circle cx="22" cy="12" r="10"/><path d="M8 8c6-9 22-9 27 0l5 2H8z" fill="#e2622a"/><path d="M14 24h18l3 34-7 46h-8l2-36-10 34-8-3 9-42z"/><path d="M14 24-6 28q-6 2-5 10l3 24q1 6 8 5l13-5z" fill="#12727a"/><path d="M-9 18h24v9H-9z" fill="#f5b700"/><path d="m31 30 15 18-3 4-15-12z"/><path d="m45 46 5 57" stroke="#20150f" stroke-width="3"/></g>
+<g id="sign"></g></svg>
+<div class="logo"><b>Broke Compass</b><span>Always points somewhere cheap</span></div></header>
+<nav class="nav" aria-label="Sections"><a href="#plan">Plan</a><a href="#airfare">Airfare</a><a href="#getting-around">Getting around</a><a href="#itinerary">Itinerary</a><a href="#weather">Weather</a><a href="#crowds">Crowds</a><a href="#hidden-gems">Hidden gems</a><a href="#worth-it">Worth the money</a></nav>
+
+<style>
+.plan{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);background:#cfe3df}.pf{background:var(--teal);background-image:radial-gradient(#ffffff14 1px,transparent 1.5px);background-size:9px 9px;color:#fff;padding:24px 22px 26px;outline:2px dashed #ffffff5c;outline-offset:-10px}.pf h2{color:#fff;margin-bottom:12px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pf label{font-weight:600;font-size:14px;display:block}.pf input:not([type=checkbox]),.pf select{width:100%;margin-top:3px;background:#fffdf8;color:var(--ink);border:1px solid #063a3f;padding:0 10px;box-shadow:inset 0 2px 3px #0003}
+.fld{margin-top:12px}.add{display:flex;gap:8px}.add input{flex:1}.add button{margin-top:3px;flex:none}
+#chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}#chips button{background:#f5b700;color:#2c2019;border:1px solid #9c7500;font-weight:700;font-size:15px;padding:0 11px;min-height:44px}#chips button span{margin-left:8px}
+.sg{display:flex;margin-top:4px}.sg button{flex:1;background:#0c4a50;color:#fff;border:1px solid #063a3f;border-radius:0;font-weight:600;font-size:15px;padding:4px 8px;line-height:1.25}.sg button:first-child{border-radius:5px 0 0 5px}.sg button:last-child{border-radius:0 5px 5px 0}.sg [aria-pressed=true]{background:#fffdf8;color:var(--deep);font-weight:700}
+.ck{display:flex!important;gap:10px;align-items:center;min-height:44px;margin-top:6px}.ck input{width:20px;min-height:20px;height:20px;accent-color:#f5b700}#msg{font-size:14px;margin-top:8px;min-height:0;font-weight:600}#msg:empty{display:none}
+.mp{display:flex;flex-direction:column;position:relative}#map{flex:1;width:100%;min-height:330px;display:block;touch-action:pan-y}.mp p{position:absolute;left:14px;bottom:8px;margin:0;font:400 15px/1.3 "Permanent Marker",cursive;color:#3b2f26;pointer-events:none;max-width:80%}
+#map path.g{cursor:pointer}#map path.g:hover{fill:#f2a85e}#map text{font:400 15px "Permanent Marker",cursive;fill:#2c2019;paint-order:stroke;stroke:#fff9ea;stroke-width:4px;pointer-events:none}
+@media(max-width:860px){.plan{grid-template-columns:minmax(0,1fr)}#map{min-height:0;height:300px;flex:none}}
+</style>
+<section class="plan" id="plan"><form class="pf" onsubmit="return false"><h2>Where to next?</h2>
+<label>Flying from<input id="city" list="cities" autocomplete="off"></label><datalist id="cities"></datalist>
+<div class="g2 fld"><label>Leave<input id="d" type="date"></label><label>Come home<input id="r" type="date"></label></div>
+<label class="fld">Total budget per person, in dollars<input id="bud" type="number" inputmode="numeric" min="0" step="50"></label>
+<div class="fld"><label for="cin">Countries you want</label><div class="add"><input id="cin" list="cl" autocomplete="off" placeholder="Type any country"><button class="glo" id="cadd" type="button">Add</button></div><datalist id="cl"></datalist><div id="chips"></div></div>
+<div class="fld"><label>With those countries</label><div class="sg" id="mode"><button type="button" data-v="best">Pick the best one</button><button type="button" data-v="all">Visit them all</button></div></div>
+<div class="fld"><label>Travel style</label><div class="sg" id="style"><button type="button" data-v="0">Dorms and street food</button><button type="button" data-v="1">Private rooms, some treats</button></div></div>
+<label class="ck"><input type="checkbox" id="mil">I have a US military ID</label><div id="msg" role="status"></div></form>
+<div class="mp"><svg id="map" role="img" aria-label="World map with your route. Orange countries have a guide."></svg><p>Tap a tan country to add it</p></div></section>
+
+<style>
+.band{padding:clamp(24px,3.4vw,40px) clamp(16px,3vw,36px)}
+#lead{font-size:18px}.pols{display:flex;gap:22px;overflow-x:auto;padding:16px 8px 22px;margin:6px -8px 0;scroll-snap-type:x proximity}.pol{flex:0 0 226px;scroll-snap-align:start;text-align:left;background:#fff;border:1px solid #d8cfc0;border-radius:2px;padding:10px 10px 14px;box-shadow:2px 5px 10px #0004;position:relative;transform:rotate(-1.4deg);display:flex;flex-direction:column;justify-content:flex-start}.pol:nth-child(even){transform:rotate(1.2deg)}.pol:nth-child(3n){transform:rotate(-.5deg)}.pol:hover{transform:rotate(0) translateY(-3px)}.pol svg{display:block;width:100%}.pol::before{content:"";position:absolute;top:-11px;left:50%;width:78px;height:22px;margin-left:-39px;background:#f5d98acc;transform:rotate(-3deg);box-shadow:0 1px 2px #0003}.pol[aria-pressed=true]::before{background:#e2622ad9}
+.pol strong{display:block;font:400 21px/1.2 "Permanent Marker",cursive;margin-top:9px}.pol b{font:600 29px/1.15 Oswald,sans-serif;color:var(--deep);display:block}.pol span{display:block;font-size:14px;line-height:1.45}.pol .ov{color:var(--ord);font-weight:700}.pol .un{color:var(--ok);font-weight:700}
+details.all summary{cursor:pointer;font:600 18px/1.4 Oswald,sans-serif;min-height:44px;padding:8px 0;color:var(--ord)}.rk{display:grid;grid-template-columns:130px minmax(0,1fr) 74px;gap:12px;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;padding:4px}.rk:hover{background:var(--kraft)}.rk strong,.rk em{font:600 18px/1.2 Oswald,sans-serif}.rk em{text-align:right}.rk div{display:flex;height:20px}.rk i{display:block;background:var(--teal)}.rk i+i{background:#f0b27a}
+.ky{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:4px 0 8px}.ky i{display:inline-block;width:12px;height:12px;margin-right:6px;background:var(--teal)}
+</style>
+<section class="band" aria-live="polite"><h1 id="ttl">Loading the guide</h1><p id="lead"></p><div class="pols" id="pols"></div>
+<details class="all"><summary>See what your budget buys in every country</summary><div class="ky"><span><i></i>Airfare</span><span><i style="background:#f0b27a"></i>Everything on the ground</span></div><div id="rank"></div></details></section>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0 36px;border-top:8px solid var(--kraft)}.post{border-bottom:2px dashed var(--line);padding:4px 0 28px;margin-bottom:26px}.post:last-child{border:0;margin:0}
+.side>div{background:var(--kraft);border:1px solid var(--line);border-radius:4px;margin-bottom:22px;padding:0 16px 14px}.side h3{background:var(--or);color:#fff;margin:0 -24px 12px;padding:8px 22px;position:relative;box-shadow:0 2px 3px #0003}.side h3::before,.side h3::after{content:"";position:absolute;top:100%;border-top:7px solid #7d2c06}.side h3::before{left:0;border-left:7px solid transparent}.side h3::after{right:0;border-right:7px solid transparent}
+.side p{font-size:15px}.ln{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dotted #b9a789;font-size:15px}.ln b{font:600 18px/1.3 Oswald,sans-serif}.ln.tt b{font-size:26px;color:var(--deep)}.ln.ov b{color:var(--ord)}.ln.un b{color:var(--ok)}
+.cks label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;line-height:1.4}.cks input{flex:none;width:19px;height:19px;min-height:19px;margin:1px 0 0;accent-color:var(--teal)}
+.tags{line-height:1.9}.tags button{background:none;border:0;padding:2px 5px;min-height:34px;color:var(--ord);text-decoration:underline;font-family:Oswald,sans-serif}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.side{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 34px;margin-top:20px;padding:0 8px}}
+.fr{display:flex;flex-wrap:wrap;gap:10px 36px;margin:14px 0}.fr b{display:block;font:600 44px/1.1 Oswald,sans-serif;color:var(--deep)}.fr span{font-size:14px;color:var(--mut)}.bk{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.leg{border-top:1px solid var(--line);padding:12px 0}.leg p{margin:.2em 0}
+#live{background:#e6f2f0;border:1px solid #a9cdc9;border-radius:4px;padding:14px 16px;margin-top:16px}#live:empty{display:none}#live div{white-space:pre-wrap;overflow-wrap:anywhere}#live ul{margin:.6em 0 0;padding-left:1.2em;font-size:14px}
+.lg{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px 28px}.lg li h3{color:var(--teal)}.lg p{margin:.2em 0}
+.day{list-style:none;margin:16px 0 0;padding:0 0 0 22px;border-left:4px dotted var(--or)}.day li{position:relative;padding:0 0 18px}.day li::before{content:"";position:absolute;left:-32px;top:5px;width:12px;height:12px;border-radius:50%;background:#fffdf8;border:4px solid var(--or)}.day .pl::before{background:var(--teal);border-color:var(--teal)}.day .wh{font:600 15px/1.4 Oswald,sans-serif;color:var(--mut)}.day p{margin:.15em 0}.day .bs{font:400 25px/1.2 Lobster,cursive;color:var(--ord);margin:4px 0 8px}.day .mv{color:var(--teal);font-weight:600;font-size:15px}
+.warn{background:#fff1c9;border:1px solid #e0b93a;padding:10px 14px;border-radius:4px;max-width:none}
+</style>
+<div class="band cols"><main>
+<section class="post" id="airfare"><h2>Airfare</h2><div id="air"></div><div id="live" aria-live="polite"></div></section>
+<section class="post" id="getting-around"><h2>Getting around</h2><div id="log"></div></section>
+<section class="post" id="itinerary"><div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center"><h2>Day by day</h2><button class="glo t" id="copy">Copy itinerary</button></div><div id="iti"></div></section>
+</main><aside class="side">
+<div><h3>The damage</h3><div id="cost"></div></div>
+<div id="milb" hidden><h3>Military perks</h3><p><a href="https://www.americanforcestravel.com/" target="_blank" rel="noopener">American Forces Travel</a> has member prices on flights, rooms and cars. Compare it with the links here.</p><p>Many US airlines waive some bag fees with a military ID. Check the policy before you pay.</p><p>Space-A flights are cheap, never guaranteed, and limited for Guard and Reserve members who are not on active orders.</p><p id="milx"></p><p><b>Hold a clearance?</b> Report foreign travel to your security manager before you go.</p></div>
+<div class="cks"><h3>Pack this</h3><div id="pack"></div></div>
+<div class="cks"><h3>Before you go</h3><div id="todo"></div></div>
+<div class="tags"><h3>All the guides</h3><div id="tags"></div></div>
+</aside></div>
+<div class="band low">
+<style>
+.low{padding-top:0}.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+.wx{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:14px 0 6px}.wx>div{text-align:center;font-size:13px;padding:4px 0;border-radius:3px}.wx .now{background:#fbe0b0;font-weight:700}.wx .tb{height:130px;position:relative}.wx .tb i{position:absolute;left:18%;right:18%;border-radius:4px;background:linear-gradient(#e2622a,#f5b700 60%,#2a98a1)}.wx .tb span{position:absolute;left:0;right:0;font-size:13px;line-height:1}.wx u{display:block;text-decoration:none;color:#0d5f86;font-weight:600}
+.cw{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;align-items:end;height:96px;margin-top:14px}.cw div{font-size:13px;text-align:center;line-height:22px}.cw i{display:block;border-radius:3px 3px 0 0;background:#2a98a1}.cw .c2 i{background:#f0b27a}.cw .c3 i{background:#c74a14}.cw .now{font-weight:700;text-decoration:underline}
+.big{font:600 34px/1.1 Oswald,sans-serif;color:var(--deep);margin:.3em 0 .1em}.cty+.cty{margin-top:26px}.cty>h3{font-size:24px;color:var(--teal)}
+.gm{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;margin-top:16px}.gm article{background:#fffbe2;padding:18px 16px 14px;box-shadow:2px 4px 8px #0003;border-top:14px solid #f4e39b}.gm article:nth-child(even){transform:rotate(.7deg)}.gm h3{font:400 20px/1.2 "Permanent Marker",cursive;color:var(--ord)}.gm p{margin:.4em 0 0}
+.sp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}.sp b{font:600 20px/1.3 Oswald,sans-serif;color:var(--deep);text-align:right}.sp p{margin:0}.sp small{font-size:14px;font-weight:700;color:var(--ok);text-align:right}.sp small.no{color:var(--mut);font-weight:400}.sk{background:var(--kraft);padding:12px 16px;border-radius:4px;margin-top:12px}.sk p{margin:.3em 0}
+</style>
+<div class="duo"><section class="post" id="weather"><h2>Weather averages</h2><div id="wxs"></div></section>
+<section class="post" id="crowds"><h2>Tourist crowds</h2><div id="cws"></div></section></div>
+<section class="post" id="hidden-gems"><h2>Hidden gems</h2><div id="gms"></div></section>
+<section class="post" id="worth-it"><h2>Where your money is best spent</h2><div id="sps"></div></section>
+</div>
+<style>.ft{background:#33231a;color:#f0e2cb}.ft a{color:#f7b267}.ft p{max-width:90ch;font-size:14px}.ft h3{font-size:22px}</style>
+<footer class="band ft"><h3>How this works</h3>
+<p>Fares are the cheapest round trip on Google Flights for February 9 to 23, 2027, checked December 15, 2026. San Francisco, San Jose, Sacramento, Los Angeles and New York have nearly every country. Other airports have about half, and the rest are estimates marked with ~. Any other dates use the same fare as a starting point, so open a live search before you decide.</p>
+<p>Daily costs, hop prices and temperatures are our own approximations for one person. Crowd levels follow the usual pattern for leisure travel. Visitor totals come from <a href="https://en.wikipedia.org/wiki/World_Tourism_rankings">UN Tourism figures on Wikipedia</a>; ones marked “about” are approximate and were not checked against an official release. Trip score is 40% budget, 35% weather and 25% crowds. A country loses 12 points when one of its main stops is out of season. It does not measure safety.</p>
+<p>Entry notes are for US citizens. Check <a href="https://travel.state.gov/">travel.state.gov</a> before you book. Advisory levels were read in December 2026. Broke Compass sells nothing and earns nothing from these links.</p></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>{
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),usd=n=>(n<0?'−$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const MO=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const GW={BKK:'Bangkok',HAN:'Hanoi',VTE:'Vientiane',PNH:'Phnom Penh',DPS:'Bali',MNL:'Manila',KTM:'Kathmandu',DEL:'Delhi',CMB:'Colombo',NRT:'Tokyo',GUA:'Guatemala City',MEX:'Mexico City',SJO:'San José',MGA:'Managua',BOG:'Bogotá',UIO:'Quito',LIM:'Lima',LPB:'La Paz',LIS:'Lisbon',ATH:'Athens',TIA:'Tirana',TBS:'Tbilisi',IST:'Istanbul',CMN:'Casablanca',AMM:'Amman'};
+// bases a short ride from the airport city, so no extra travel day is needed at the end
+const NEAR='GUA:Antigua,CMB:South coast,DPS:Canggu,DPS:Ubud,SJO:La Fortuna,MGA:Granada,LIS:Ericeira,AMM:Amman'.split(',');
+// stops that mostly shut down outside these months (1 to 12)
+const OPEN={ALB:[['Shkodër and the Alps',6,10,'the mountain pass is under snow and guesthouses close']],GRC:[['Naxos',4,10,'most hostels close and ferries thin out']],GEO:[['Svaneti: Mestia and Ushguli',5,10,'the trails are snowed in, though Mestia has skiing']],TUR:[['Antalya and Olympos',4,11,'the treehouse camps wind down and the sea is cold']]};
+const shut=(c,m=mon())=>(OPEN[c]||[]).filter(x=>m+1<x[1]||m+1>x[2]);
+let G,H,EV,F,AIR,CITY,shapes=[],S={town:'San Francisco, CA',home:'SFO',d:'2027-02-09',r:'2027-02-23',bud:2000,C:['GTM','COL','THA'],mode:'best',sty:0,mil:false},pick=null,txt='',sample=null,canWeb=false,busy=false;
+const day=s=>{const[y,m,k]=s.split('-');return new Date(+y,m-1,+k)},iso=t=>t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),plus=(s,n)=>{const x=day(s);x.setDate(x.getDate()+n);return iso(x)},lab=s=>day(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),short=s=>day(s).toLocaleDateString('en-US',{month:'short',day:'numeric'}),N=()=>Math.round((day(S.r)-day(S.d))/864e5);
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('bc-'+k));localStorage.setItem('bc-'+k,JSON.stringify(v))}catch{return null}};
+const mi=(a,b)=>d3.geoDistance(a,b)*3959,at=c=>[G[c].lng,G[c].lat],hm=()=>[AIR[S.home][2],AIR[S.home][1]],mon=()=>day(plus(S.d,Math.floor(Math.max(0,N())/2))).getMonth();
+/* fares */
+const zone=c=>{const g=G[c];return g.lng<-30?'am':g.lng>60?'as':'eu'};
+function fare(c){const g=G[c],a=g.ap,x=F[S.home]&&F[S.home][a];if(x)return{p:x[0],st:x[1],src:S.home};
+ if(g.fare&&(!g.from||g.from==S.home))return{p:g.fare,st:1,est:1,why:'Claude’s web research, not a live quote'};
+ const us=!AIR[S.home][3],P=us?Object.keys(F).filter(o=>AIR[o]&&!AIR[o][3]).sort((p,q)=>mi(hm(),[AIR[p][2],AIR[p][1]])-mi(hm(),[AIR[q][2],AIR[q][1]])):[],b=F[S.home]?S.home:P[0];
+ if(us&&F[b][a])return{p:F[b][a][0],st:F[b][a][1]+1,est:1,why:`the fare from ${b}, the nearest airport we priced`};
+ if(us&&F.SFO[a]){const R=Object.keys(G).filter(k=>F[b][G[k].ap]&&F.SFO[G[k].ap]),Z=R.filter(k=>zone(k)==zone(c)),m=d3.median(Z.length>1?Z:R,k=>F[b][G[k].ap][0]/F.SFO[G[k].ap][0])||1;return{p:Math.round(F.SFO[a][0]*m/10)*10,st:1,est:1,why:`the San Francisco fare, scaled by how ${b} compares on other routes`}}
+ return{p:Math.round((230+mi(hm(),at(c))*.085)/10)*10,st:1,est:1,why:'distance alone, because we have no fare for this route'}}
+/* flight time and arrival day */
+function fly(c,st){const h=mi(hm(),at(c))/510+1+st*2.5,z=Math.round(G[c].lng/15)-Math.round(hm()[0]/15);return{h:Math.round(h),off:Math.max(0,Math.floor((11+h+z)/24))}}
+/* choose stops: by priority while they fit, kept in travel order, then stretch the best ones */
+function route(c,n){const g=G[c],no=shut(c).map(x=>x[0]),P=g.st.map((s,i)=>({s,i})).filter(x=>!no.includes(x.s[0])).sort((a,b)=>a.s[1]-b.s[1]),T=[];let left=n;
+ for(const x of P){if(T.length&&left<x.s[2]&&!(left>1&&left==x.s[2]-1))break;const k=Math.min(x.s[2],Math.max(left,1));T.push({...x,n:k});left-=k;if(left<=0)break}
+ for(let go=1;left>0&&go;){go=0;for(const t of T)if(left>0&&t.n<t.s[3]){t.n++;left--;go=1}}
+ if(left>0)T[0].n+=left;return T.sort((a,b)=>a.i-b.i)}
+const hopOf=(a,b)=>H[[a,b].sort().join('-')]||[`Fly. Compare one-way fares from ${GW[G[a].ap]||G[a].n} to ${GW[G[b].ap]||G[b].n}`,Math.round((60+mi(at(a),at(b))*.1)/5)*5];
+function order(C){if(C.length<2)return C;let best,m=1e9;const go=(L,R,d)=>{if(d>m)return;if(!R.length){const t=d+mi(at(L[L.length-1]),hm());if(t<m){m=t;best=L}return}for(const x of R)go([...L,x],R.filter(y=>y!=x),d+mi(L.length?at(L[L.length-1]):hm(),at(x)))};go([],C,0);return best}
+function plan(C){const n=N(),f=C.map(fare),a=f[0],z=f[f.length-1],multi=C.length>1,p=multi?Math.round((a.p+z.p)/2*1.1/10)*10:a.p,fl=fly(C[0],a.st),ground=Math.max(1,n-fl.off),per=C.map((_,i)=>Math.floor(ground/C.length)+(i<ground%C.length?1:0)),R=C.map((c,i)=>{const g=G[c],w=GW[g.ap]||g.gw||g.n;
+   let T=route(c,per[i]);const L=T[T.length-1],end=i==C.length-1&&!L.s[0].includes(w)&&!NEAR.some(x=>x.startsWith(g.ap)&&L.s[0].includes(x.slice(4)));
+   if(end&&per[i]>4){T=route(c,per[i]-1);if(T[T.length-1].s[0].includes(w))T[T.length-1].n++;else T.back=w}
+   return{c,T}});
+ let hops=0,live=0;R.forEach((x,i)=>{x.T.forEach(t=>hops+=+t.s[5]||0);if(x.T.back)hops+=Math.min(60,+x.T[x.T.length-1].s[5]||20);live+=per[i]*G[x.c].c[S.sty];if(i)hops+=hopOf(R[i-1].c,x.c)[1]});
+ return{C,R,per,n,fl,p,est:multi||a.est,why:multi?'half of each country’s round trip, plus 10%':a.why,st:a.st,src:a.src,hops,live,t:p+hops+live}}
+/* scores */
+const wS=(g,m)=>{const h=g.hi[m],t=h>=66&&h<=87?1:h>87?Math.max(0,1-(h-87)/16):Math.max(0,1-(66-h)/34);return t*.55+Math.max(0,1-g.wet[m]/20)*.45},cS=(g,m)=>[1,.6,.2][g.cr[m]-1],bS=t=>S.bud?Math.max(0,Math.min(1,.55+(S.bud-t)/S.bud)):Math.max(0,1-t/5000);
+const score=(c,t)=>Math.round(40*bS(t)+35*wS(G[c],mon())+25*cS(G[c],mon()))-12*shut(c).length,bestM=g=>MO.map((_,m)=>m).sort((a,b)=>(wS(g,b)*.6+cS(g,b)*.4)-(wS(g,a)*.6+cS(g,a)*.4))[0];
+const CR=['','Quiet','Moderate','Busy'],mood=(g,m)=>(g.hi[m]>=90?'Hot':g.hi[m]>=76?'Warm':g.hi[m]>=62?'Mild':g.hi[m]>=48?'Cool':'Cold')+(g.wet[m]<=4?' and dry':g.wet[m]<=10?', some rain':', often wet');
+/* polaroid scenes */
+function scene(k,id){const P=[['#8fd0d3','#fbe3b2'],['#f3a56b','#fbe0a8'],['#5aa9b8','#f7d9b5'],['#f08a6b','#ffd9a0']][[...id].reduce((a,c)=>a+c.charCodeAt(0),0)%4],u='s'+id,
+ A={peaks:'<path d="M0 108 42 52 66 82 104 26 146 88 168 62 206 104V150H0Z" fill="#7b8fa3"/><path d="m104 26 17 25-10-3-8 9-9-8-8 3zM42 52l10 13-9-2-7 6-6-3z" fill="#fff"/><path d="M0 118q50-22 100-4t106-6v42H0Z" fill="#4d7a3c"/><path d="m24 126 7-24 7 24zm18 6 6-20 6 20zm126-4 7-26 7 26z" fill="#28502a"/>',
+ volcano:'<path d="m20 118 62-78q5-5 12 0l10 4 62 74Z" fill="#6c5568"/><path d="m82 40 22 4 8 14-12-4-8 14-8-16-12 4z" fill="#e2622a"/><path d="M90 38q-16-14 2-22t6-16q28 4 22 18t-14 22z" fill="#fff" opacity=".75"/><path d="M0 112q60-14 110 0t96-4v42H0Z" fill="#3f7a4a"/><path d="M0 130h206v20H0Z" fill="#2a98a1"/>',
+ beach:'<path d="M0 92h206v58H0Z" fill="#2aa3ab"/><path d="M120 92q4-34 22-40 22 4 26 40z" fill="#47724a"/><path d="M0 128q70-20 206 2v20H0Z" fill="#f6dfaa"/><path d="M38 136q-2-44 14-70" stroke="#6f4a2e" stroke-width="5" fill="none"/><path d="M52 66q-24-14-36 4 20-6 36-4zm0 0q-12-24-30-16 18 2 30 16zm0 0q20-20 36-2-20-4-36 2zm0 0q22-4 26 16-10-14-26-16z" fill="#2f6b35"/><path d="m92 116 34-2-5 9h-23zM108 114V92l14 20z" fill="#c74a14"/>',
+ temple:'<path d="M0 116h206v34H0Z" fill="#5d8a4a"/><path d="M50 116V98h106v18zM62 98l8-14h66l8 14zM74 84l8-12h42l8 12z" fill="#b5440f"/><path d="m88 72 15-50 15 50z" fill="#f5b700"/><path d="M103 22V10" stroke="#f5b700" stroke-width="2"/><path d="m40 100 10 0 0-6-14 0zm116 0h10l4-6h-14z" fill="#8a2f06"/><path d="M96 116v-12q7-9 14 0v12z" fill="#3b1a0c"/><path d="m16 116 4-30 8 30zm160 0 6-34 6 34z" fill="#e9b949"/>',
+ ruins:'<path d="M0 114h206v36H0Z" fill="#547d3f"/><path d="M36 118h134l-13-18H49zm15-18h104L143 82H63zm14-18h76l-11-16H76z" fill="#b59b78"/><path d="M82 66V46h42v20z" fill="#9b8160"/><path d="M78 46h50l-6-8H84z" fill="#7d6649"/><path d="M96 118h14V66H96z" fill="#d8c19b"/><path d="M98 64V52h10v12z" fill="#3b2f26"/><path d="M0 122q16-30 34-4v32H0zm168 0q22-30 38-8v36h-38z" fill="#2f5a2c"/>',
+ city:'<path d="M0 100q60-24 110-10t96-8v68H0Z" fill="#8a9a6a"/>'+[[8,82,30,'#d9653b'],[40,70,26,'#f0c169'],[68,88,28,'#4fa0a0'],[98,64,24,'#e9dcc3'],[124,80,30,'#c9574a'],[156,72,22,'#e7a24f'],[180,90,26,'#7fb3a8']].map(([x,y,w,c])=>`<path d="M${x} 150V${y}h${w}v${150-y}z" fill="${c}"/><path d="M${x-2} ${y}l${w/2+2}-13 ${w/2+2} 13z" fill="#8a3a1c"/><path d="M${x+6} ${y+10}h5v8h-5zm9 0h5v8h-5zm-9 17h5v8h-5zm9 0h5v8h-5z" fill="#3b2f2699"/>`).join(''),
+ desert:'<path d="M0 90 30 58h26l10 28 50-34h30l12 30 48-12v80H0Z" fill="#b8603a"/><path d="M0 112q54-30 112-4t94-10v52H0Z" fill="#e9a35c"/><path d="M0 134q70-22 120-4t86-8v28H0Z" fill="#d4834a"/><path d="m116 126 4-10 5 0 3-6 5 6 6-2 2 4 5-8 4 1-5 11-2 12h-2l-1-9h-12l-2 9h-2l0-9z" fill="#3b2016"/>'};
+ return`<svg viewBox="0 0 206 150" aria-hidden="true"><defs><linearGradient id="${u}" x2="0" y2="1"><stop stop-color="${P[0]}"/><stop offset="1" stop-color="${P[1]}"/></linearGradient></defs><path d="M0 0h206v150H0Z" fill="url(#${u})"/><circle cx="168" cy="34" r="13" fill="#fff4cf"/>${A[k]||A.peaks}<path d="M0 0h206v150H0Z" fill="#f5b700" opacity=".07"/></svg>`}
+/* map */
+function map(){const el=$('#map'),w=el.clientWidth,h=el.clientHeight;if(!w||!shapes.length)return;const C=cur.C,sh=S.mode=='all'?C:S.C.filter(c=>G[c]),pts=[hm(),...sh.map(at)],mid=d3.geoInterpolate(hm(),at(C[C.length-1]||C[0]))(.5),pr=d3.geoNaturalEarth1().rotate([-mid[0],0]);
+ pr.fitExtent([[50,46],[w-60,h-50]],{type:'MultiPoint',coordinates:[...pts,[mid[0],-8],[mid[0],44]]});const path=d3.geoPath(pr),leg=[hm(),...C.map(at),...(C.length>1?[hm()]:[])];
+ let o=`<rect width="${w}" height="${h}" fill="#bcdcd8"/>`+shapes.map(f=>{const i=f.properties.id,g=G[i],on=S.C.includes(i);return`<path d="${path(f)||''}" ${g?`class="g" data-c="${i}"`:''} fill="${on?'#e2622a':g?'#e3b982':'#f3ead6'}" stroke="#b79a73" stroke-width=".6">${g?`<title>${esc(g.n)}</title>`:''}</path>`}).join('');
+ o+=`<path d="${leg.slice(1).map((p,i)=>path({type:'LineString',coordinates:[leg[i],p]})||'').join('')}" fill="none" stroke="#a3160c" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round" pointer-events="none"/>`;
+ const used=[];[[hm(),S.home],...sh.map(c=>[at(c),G[c].n])].forEach(([p,t],i)=>{const q=pr(p);if(!q)return;let y=q[1]-10;while(used.some(u=>Math.abs(u[0]-q[0])<80&&Math.abs(u[1]-y)<17))y+=18;used.push([q[0],y]);const end=q[0]>w-100;o+=`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="${i?'#a3160c':'#0c4a50'}" stroke="#fff" stroke-width="2" pointer-events="none"/><text x="${q[0]+(end?-10:10)}" y="${y}" text-anchor="${end?'end':'start'}">${esc(t)}</text>`});
+ el.setAttribute('viewBox',`0 0 ${w} ${h}`);el.innerHTML=o}
+function sign(C){const L=C.slice(0,3);$('#sign').innerHTML=`<path d="M716 96h9v178h-9z" fill="#5b3a22"/>`+L.map((c,i)=>{const y=106+i*36,n=G[c].n,w=Math.max(104,n.length*9.5+66),l=i%2?-1:1,x=720;return`<path d="M${x-l*22} ${y}h${l*w}l${l*14} 14 ${-l*14} 14h${-l*w}z" fill="${['#a5713f','#8f5e33','#b98249'][i]}" stroke="#4b2f1a" stroke-width="2"/><text x="${x-l*22+l*w/2}" y="${y+19}" text-anchor="middle" font-family="Permanent Marker,cursive" font-size="14" fill="#fff3da">${esc(n)} ${Math.round(mi(hm(),at(c))).toLocaleString('en-US')} mi</text>`}).join('')}
+/* links */
+const sl=(a,b,d,r)=>{const z=x=>x.slice(2).replace(/-/g,'');return[['Google Flights',`https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights to ${b} from ${a} on ${d}`+(r?` through ${r}`:' one way'))}&curr=USD`],['Kayak',`https://www.kayak.com/flights/${a}-${b}/${d}${r?'/'+r:''}`],['Skyscanner',`https://www.skyscanner.com/transport/flights/${a.toLowerCase()}/${b.toLowerCase()}/${z(d)}/${r?z(r)+'/':''}`]]},bt=(L,k)=>L.map(([n,u])=>`<a class="glo ${k||''}" target="_blank" rel="noopener" href="${esc(u)}">${n}</a>`).join('');
+let cur={C:[]};
+const bad=()=>!S.d||!S.r||N()<3?'Pick a return date at least three days after you leave.':N()>90?'Plans go up to 90 days. Pick closer dates.':!S.C.some(c=>G[c])?'Add at least one country.':'';
+function chips(){$('#chips').innerHTML=S.C.map(c=>`<button type="button" data-x="${esc(c)}" aria-label="Remove ${esc(G[c].n)}">${esc(G[c].n)}<span aria-hidden="true">×</span></button>`).join('')}
+function ui(){for(const[k,v]of[['mode',S.mode],['style',S.sty]])document.querySelectorAll(`#${k} button`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));$('#city').value=S.town;$('#d').value=S.d;$('#r').value=S.r;$('#bud').value=S.bud||'';$('#mil').checked=S.mil;$('#milb').hidden=!S.mil;chips()}
+function draw(){store('trip',S);chips();const e=bad();$('#msg').textContent=e;if(e)return;$('#live').innerHTML='';
+ const n=N(),m=mon(),all=S.mode=='all'&&S.C.length>1,One=S.C.map(c=>{const p=plan([c]);return{c,p,s:score(c,p.t)}}).sort((a,b)=>b.s-a.s);
+ if(!pick||!G[pick]||all)pick=One[0].c;const p=cur=all?plan(order(S.C)):plan([pick]),g=G[p.C[0]],left=S.bud-p.t,nm=p.C.map(c=>G[c].n),join=nm.length>1?nm.slice(0,-1).join(', ')+' and '+nm[nm.length-1]:nm[0];
+ $('#ttl').textContent=`${n} days in ${join} for about ${usd(p.t)}`;
+ const top=!all&&pick==One[0].c;
+ $('#lead').textContent=(all?`One route, in the order that covers the fewest miles. `:`${top&&One.length>1?`The best match of your ${One.length} countries. `:''}${g.hook} `)+(S.bud?left>=0?`That leaves ${usd(left)} of your ${usd(S.bud)}.`:`That is ${usd(-left)} over your ${usd(S.bud)}.`:'')+(p.C.some(c=>G[c].adv>=3)?` Heads up: ${p.C.filter(c=>G[c].adv>=3).map(c=>G[c].n).join(' and ')} ${p.C.filter(c=>G[c].adv>=3).length>1?'have':'has'} a US Level 3 advisory.`:'');
+ const card=x=>{const g=G[x.c],d=S.bud-x.p.t;return`<button class="pol" data-p="${esc(x.c)}" aria-pressed="${p.C.includes(x.c)}">${scene(g.k,x.c)}<strong>${esc(g.n)}</strong><b>${x.p.est?'~':''}${usd(x.p.t)}</b>${S.bud?`<span class="${d<0?'ov':'un'}">${d<0?usd(-d)+' over budget':usd(d)+' to spare'}</span>`:''}<span>${mood(g,m)} in ${MO[m]}</span><span>${CR[g.cr[m]]} season · trip score ${x.s}</span>${g.adv>=3?`<span class="ov">US advisory Level ${g.adv}</span>`:''}</button>`};
+ const Ev=Object.keys(G).map(c=>{const p=plan([c]);return{c,p,s:score(c,p.t)}}).sort((a,b)=>a.p.t-b.p.t),more=[...Ev].filter(x=>!S.C.includes(x.c)&&G[x.c].adv<3).sort((a,b)=>b.s-a.s).slice(0,Math.max(0,4-One.length));
+ $('#pols').innerHTML=One.map(card).join('')+more.map(x=>card(x).replace('<strong>','<span class="mu">Not on your list, but worth a look</span><strong>')).join('');
+ const M=Ev[Ev.length-1].p.t;$('#rank').innerHTML=Ev.map(x=>`<button class="rk" data-p="${esc(x.c)}"><strong>${esc(G[x.c].n)}</strong><div><i style="width:${x.p.p/M*100}%"></i><i style="width:${(x.p.t-x.p.p)/M*100}%"></i></div><em style="color:${S.bud&&x.p.t>S.bud?'var(--ord)':'var(--ok)'}">${usd(x.p.t)}</em></button>`).join('');
+ air(p);logs(p);iti(p);
+ const each=f=>p.C.map(c=>`<div class="cty">${p.C.length>1?`<h3>${esc(G[c].n)}</h3>`:''}${f(G[c],c)}</div>`).join('');
+ $('#wxs').innerHTML=each(g=>{const lo=Math.min(...g.lo),hi=Math.max(...g.hi),y=v=>(hi-v)/(hi-lo||1)*94+18;return`<p class="big">${g.hi[m]}°F by day, ${g.lo[m]}°F at night</p><p>${MO[m]} is ${mood(g,m).toLowerCase()}, with ${g.lo[m]<36?'rain or snow':'rain'} on about ${g.wet[m]} ${g.wet[m]==1?'day':'days'}. ${esc(g.wn)}</p><div class="wx" role="img" aria-label="${MO.map((q,i)=>`${q} ${g.hi[i]} high ${g.lo[i]} low ${g.wet[i]} wet days`).join('; ')}">${MO.map((q,i)=>`<div class="${i==m?'now':''}"><div class="tb"><span style="top:${y(g.hi[i])-15}px">${g.hi[i]}</span><i style="top:${y(g.hi[i])}px;height:${Math.max(6,y(g.lo[i])-y(g.hi[i]))}px"></i><span style="top:${y(g.lo[i])+3}px">${g.lo[i]}</span></div><u>${g.wet[i]}</u>${q.slice(0,1)}<span class="lg3">${q.slice(1,3)}</span></div>`).join('')}</div><p class="mu">Bars run from the average high down to the average low. Blue numbers are wet days in the month.</p>`});
+ $('#cws').innerHTML=each(g=>{const b=bestM(g);return`<p class="big">${CR[g.cr[m]]} in ${MO[m]}</p><p>${g.arr?`International visitors: ${esc(g.arr)}. `:''}${b==m?'You picked the sweet spot for weather against crowds.':`The sweet spot for weather against crowds is ${MO[b]}.`}${g.cr[m]==3?' Book your first two nights and any big-name ticket before you fly.':g.cr[m]==1?' Walk in and bargain. Some hostels and tours may be closed.':' Book the first night and leave the rest loose.'}</p><div class="cw" role="img" aria-label="${MO.map((q,i)=>q+' '+CR[g.cr[i]]).join(', ')}">${MO.map((q,i)=>`<div class="c${g.cr[i]}${i==m?' now':''}"><i style="height:${g.cr[i]*23}px"></i>${q.slice(0,1)}<span class="lg3">${q.slice(1,3)}</span></div>`).join('')}</div>`});
+ $('#gms').innerHTML=each(g=>`<div class="gm">${g.gm.map(x=>`<article><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></article>`).join('')}</div>`);
+ const cheap=s=>+((String(s).match(/\$([\d,]+)/)||[0,'0'])[1].replace(/,/g,''));
+ $('#sps').innerHTML=(S.bud?`<p>${left>0?`You have about ${usd(left)} left after the basics. Put it here first.`:'You have nothing left after the basics, so treat these as reasons to save a little longer.'}</p>`:'')+each(g=>g.sp.map(x=>{const ok=cheap(x[1])<=left;return`<div class="sp"><h3>${esc(x[0])}</h3><b>${esc(x[1])}</b><p>${esc(x[2])}</p>${S.bud?`<small class="${ok?'':'no'}">${ok?'Fits your budget':'Over budget'}</small>`:''}</div>`}).join('')+`<div class="sk"><h3>Save here instead</h3>${g.sv.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`);
+ const dl=p.live,F_=[['Airfare'+(p.est?', estimated':''),p.p],['Beds',dl*.38],['Food and drink',dl*.32],['Local rides and entry fees',dl*.3],['Long hops between stops',p.hops]];
+ let over='';if(S.bud&&left<0){const per=p.live/p.per.reduce((a,b)=>a+b,0),cut=Math.ceil(-left/per);over=p.n-cut>=4&&p.C.length==1?`<p>Going home about ${cut} ${cut==1?'day':'days'} sooner would close the gap.</p>`:`<p>Try ${S.sty?'dorms and street food, or ':''}a cheaper country from the full list.</p>`}
+ $('#cost').innerHTML=F_.map(x=>`<div class="ln"><span>${x[0]}</span><b>${usd(x[1])}</b></div>`).join('')+`<div class="ln tt"><span>Total for one</span><b>${usd(p.t)}</b></div>`+(S.bud?`<div class="ln ${left<0?'ov':'un'}"><span>${left<0?'Over budget':'Left for treats'}</span><b>${usd(Math.abs(left))}</b></div>`:'')+over+`<p class="mu">Not included: travel insurance, visas, vaccines and gear.</p>`;
+ pack(p,m);todo(p);sign(all?p.C:[...new Set([pick,...S.C])]);map();
+ const J={JPN:'The New Sanno in Tokyo is a US military hotel. Check whether your status qualifies before you book.'};$('#milx').textContent=p.C.map(c=>J[c]||'').join(' ');$('#milx').hidden=!p.C.some(c=>J[c]);
+ $('#tags').innerHTML=Object.keys(G).sort((a,b)=>G[a].n<G[b].n?-1:1).map(c=>`<button data-p="${esc(c)}" style="font-size:${15+[...G[c].n].length%4*3}px">${esc(G[c].n)}</button>`).join(' ')}
+function air(p){const a=G[p.C[0]],z=G[p.C[p.C.length-1]],w=p.C.length>1,off=S.d!=F0.trip[0]||S.r!=F0.trip[1];
+ $('#air').innerHTML=`<div class="fr"><div><b>${p.est?'~':''}${usd(p.p)}</b><span>${w?`into ${esc(GW[a.ap]||a.ap)}, home from ${esc(GW[z.ap]||z.ap)}`:`round trip, ${S.home} to ${esc(a.ap)}`}</span></div><div><b>${p.fl.h} hours</b><span>each way, roughly, with ${p.st==0?'no stops':p.st+(p.st==1?' stop':' stops')}</span></div></div>
+ ${p.est?`<p><b>This is an estimate.</b> It uses ${esc(p.why)}. The buttons show the real price.</p>`:`<p>Cheapest fare we saw on December 15, 2026, for February 9 to 23, 2027.</p>`}${off&&!p.est?'<p><b>Your dates are different.</b> Holidays and summer can add 30% or more, so check before you trust the total.</p>':''}
+ <h3>Search your dates live</h3>${w?`<div class="leg"><p>Out: ${S.home} to ${esc(a.ap)}, ${short(S.d)}</p><div class="bk">${bt(sl(S.home,a.ap,S.d))}</div></div><div class="leg"><p>Home: ${esc(z.ap)} to ${S.home}, ${short(S.r)}</p><div class="bk">${bt(sl(z.ap,S.home,S.r))}</div></div><p>Then price both as one multi-city ticket. It is often cheaper than two one-ways.</p>`:`<div class="bk">${bt(sl(S.home,a.ap,S.d,S.r))}</div>`}
+ <p>Flying a Tuesday or Wednesday and shifting by a day or two usually saves the most. Carry-on only avoids the bag fees that budget airlines live on.</p>
+ <button class="glo t" id="ask" ${canWeb?'':'hidden'}>Have Claude check what’s changed</button>`}
+const LT=['Moving between towns','Sleeping','Money','Staying safe'];
+function logs(p){$('#log').innerHTML=p.C.map((c,i)=>{const g=G[c],h=i?hopOf(p.C[i-1],c):0;return`<div class="cty">${p.C.length>1?`<h3>${esc(g.n)}</h3>`:''}${h?`<p><b>From ${esc(G[p.C[i-1]].n)}:</b> ${esc(h[0])}. About ${usd(h[1])}.</p>`:''}<p><b>Getting in:</b> ${esc(g.visa)}</p>${g.adv>=3?`<p class="warn"><b>US advisory Level ${g.adv}: Reconsider travel.</b> Read the <a href="https://travel.state.gov/" target="_blank" rel="noopener">current advisory</a> before you book.</p>`:''}<ul class="lg">${g.lg.map((x,j)=>`<li><h3>${LT[j]||'Also'}</h3><p>${esc(x)}</p></li>`).join('')}</ul>${g.src?`<p class="mu">Written by Claude from a web search. Check anything that matters. ${g.src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ')}</p>`:''}</div>`}).join('')+`<div class="bk">${bt([['Hostelworld','https://www.hostelworld.com/'],['Rome2Rio','https://www.rome2rio.com/'],...(p.C.some(c=>zone(c)=='as')?[['12Go','https://12go.asia/']]:[])],'t')}</div>`}
+function iti(p){const R=[],ev=EV.filter(v=>p.C.some(c=>v[2].split(' ').includes(c))&&S.d<=v[1]&&S.r>=v[0]);let d=S.d;
+ R.push({a:d,pl:1,t:`Fly out of ${S.home}`,x:`About ${p.fl.h} hours to ${GW[G[p.C[0]].ap]||G[p.C[0]].n}.${p.fl.off?` You land ${p.fl.off==1?'the next day':'two days later'} local time.`:''}`});d=plus(d,p.fl.off);
+ p.R.forEach(({c,T},ci)=>{T.forEach((t,ti)=>{const A=t.s[6],n=t.n;let mv=t.s[4];if(ci&&!ti)mv=hopOf(p.R[ci-1].c,c)[0];
+   let used=0;for(let i=0;i<n;i++){const D=plus(d,i);const first=!ci&&!ti&&!i&&n>1;
+    if(first){R.push({a:D,bs:t.s[0],cn:G[c].n,mv,t:'Land and settle in',x:'Check in, drop the bag, find dinner within walking distance. Sleep on local time.'});continue}
+    const hr=+((mv.match(/(\d+)(?: to \d+)? hours/)||[])[1]||0);if(!i&&n>1&&((ci&&!ti)||(hr>=5&&!/night|sleeper|fly|flight/i.test(mv)))){R.push({a:D,bs:t.s[0],cn:G[c].n,mv,t:ci&&!ti?`Cross to ${G[c].n}`:'Travel day',x:'Getting there takes most of the day. Find a bed, then dinner.'});continue}
+    const q=A[used++];if(q){const[h,x]=String(q).split('|');R.push({a:D,bs:i?'':t.s[0],cn:G[c].n,mv:i?'':mv,t:h,x:x||''})}else{const l=R[R.length-1];if(l.open)l.b=D;else R.push({a:D,open:1,t:'Open',x:`Nothing planned in ${t.s[0]}. Rest, follow a tip from the hostel, or use a hidden gem from below.`})}}
+   d=plus(d,n)});if(T.back){R.push({a:d,bs:`Back to ${T.back}`,cn:G[c].n,t:'Return for your flight',x:'A buffer night here means a late bus or canceled ferry does not cost you the flight home.'});d=plus(d,1)}});
+ R.push({a:S.r,pl:1,t:`Fly home to ${S.home}`,x:'Be at the airport three hours early.'});
+ const thin=p.C.length>1&&Math.min(...p.per)<5?`<p class="warn"><b>That is a lot of borders.</b> You get about ${Math.min(...p.per)} nights per country. Drop one, or add ${(5-Math.min(...p.per))*p.C.length} days.</p>`:'',dn=s=>Math.round((day(s)-day(S.d))/864e5)+1,W=x=>x.b?`Days ${dn(x.a)} to ${dn(x.b)} · ${lab(x.a)} to ${lab(x.b)}`:`Day ${dn(x.a)} · ${lab(x.a)}`;
+ const cl=p.C.flatMap(c=>shut(c).map(x=>`<p class="warn"><b>Left out ${esc(x[0].split(':')[0])}.</b> In ${MO[mon()]} ${esc(x[3])}. It works best from ${MO[x[1]-1]} to ${MO[x[2]-1]}.</p>`)).join('');
+ $('#iti').innerHTML=thin+cl+ev.map(v=>`<p class="warn">${esc(v[3])}</p>`).join('')+`<ol class="day">${R.map(x=>`<li class="${x.pl?'pl':''}">${x.bs?`<p class="bs">${esc(x.bs)}${p.C.length>1?', '+esc(x.cn):''}</p>`:''}<div class="wh">${W(x)}</div><h3>${esc(x.t)}</h3>${x.mv?`<p class="mv">${esc(x.mv)}</p>`:''}<p>${esc(x.x)}</p></li>`).join('')}</ol><p class="mu">A starting plan. Nothing is booked, so check opening days and transport before you pay.</p>`;
+ txt=[$('#ttl').textContent,'',...ev.map(v=>v[3]),...R.map(x=>`${W(x)}${x.bs?` (${x.bs})`:''}: ${x.t}. ${x.mv?x.mv+'. ':''}${x.x}`),'',...p.C.map(c=>`${G[c].n} entry: ${G[c].visa}`),'Planned with Broke Compass.'].join('\n')}
+const cks=(el,k,L)=>{const on=store(k)||{};el.innerHTML=L.map((x,i)=>`<label><input type="checkbox" id="${k}${i}" data-k="${k}" data-t="${esc(x.replace(/<[^>]+>/g,''))}" ${on[x.replace(/<[^>]+>/g,'')]?'checked':''}><span>${x}</span></label>`).join('')};
+function pack(p,m){const g=p.C.map(c=>G[c]),lo=Math.min(...g.map(x=>x.lo[m])),hi=Math.max(...g.map(x=>x.hi[m])),w=Math.max(...g.map(x=>x.wet[m])),k=g.map(x=>x.k),L=['40-liter pack, under 22 pounds','5 shirts, 2 bottoms, 5 pairs of underwear. Wash weekly'];
+ if(lo<45)L.push('Warm layer, hat and gloves');else if(lo<60)L.push('One fleece for cool nights');if(w>8)L.push('Rain jacket and a pack cover');if(hi>76)L.push('Swimsuit, sun hat, reef-safe sunscreen');if(k.some(x=>/peaks|volcano|desert/.test(x)))L.push('Broken-in trail shoes and a headlamp');if(k.some(x=>/temple/.test(x))||p.C.some(c=>/MAR|JOR|TUR|IDN/.test(c)))L.push('A layer that covers shoulders and knees');
+ L.push('Padlock, earplugs, quick-dry towel','Water filter bottle','Power bank and a universal adapter');cks($('#pack'),'pack',L)}
+function todo(p){const L=['Passport valid six months past your return, with two blank pages','Two bank cards, kept apart, from different banks','Travel insurance that covers motorbikes and trekking if you plan either','<a href="https://wwwnc.cdc.gov/travel/destinations/list" target="_blank" rel="noopener">CDC vaccine list</a>, six weeks ahead','<a href="https://mytravel.state.gov/s/step" target="_blank" rel="noopener">STEP enrollment</a> for embassy alerts','Offline maps and an eSIM'];cks($('#todo'),'todo',L)}
+/* add countries */
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function add(v){const q=fold(v),c=Object.keys(G).find(k=>fold(G[k].n)==q||k.toLowerCase()==q)||(q=='turkiye'?'TUR':null);if(!q)return;if(c){if(!S.C.includes(c))S.C.push(c);if(S.C.length>5){S.C.shift()}pick=S.mode=='best'?null:pick;$('#cin').value='';draw();return}
+ if(!canWeb){$('#msg').textContent=`No built-in guide for ${v}. Open this page signed in to Claude and it can research one. Meanwhile, pick from the list.`;return}research(v)}
+const str=(x,n=400)=>String(x??'').slice(0,n),num=(x,a,b,d)=>{x=+x;return isFinite(x)?Math.min(b,Math.max(a,x)):d};
+const FAIL={not_granted:'Claude access was declined, so only the built-in guides work.',rate_limited:'You have hit a usage limit. Try again later.',session_expired:'Sign in to Claude again, then retry.',refused:'Claude would not research that one.'};
+async function research(v){if(busy)return;busy=true;$('#cadd').disabled=true;$('#msg').textContent=`Claude is researching ${v}. This takes a minute or two.`;
+ try{const j=await sample.json(`You write for a backpacking trip planner. Research this destination country for a budget backpacker who is a US citizen: "${str(v,60)}". If it is not a real country or territory, reply {"error":"not a country"}.
+Use web search for entry rules, the US State Department advisory level, safety, visitor numbers, and a typical cheapest economy round trip from ${AIR[S.home][0]} (${S.home}) around ${S.d} to ${S.r}. Today is ${iso(new Date())}. Never invent a source. Plain, specific, short sentences.
+Reply with only one JSON object:
+{"id":"ISO 3166 alpha-3","n":"Country","k":"one of peaks|volcano|beach|temple|ruins|city|desert","ap":"IATA code of main airport","gw":"airport city","lat":0,"lng":0,"adv":1-4 advisory level,"fare":typical cheapest round trip in USD,"c":[daily USD on a shoestring,daily USD with private rooms],"arr":"e.g. 5.2M (2025)","hi":[12 monthly average highs in F],"lo":[12 lows in F],"wet":[12 wet days per month],"cr":"12 digits Jan-Dec, 1 quiet 2 moderate 3 busy","wn":"one sentence on regional weather, naming the city averaged","hook":"one sentence on why go","visa":"entry rule for US citizens","st":[4 or 5 stops in travel order: ["Place",priority 1 is best and unique,min nights,max nights,"how you get here",USD cost,["Title|one sentence", 2 to 4 of these]]],"lg":["transport","sleeping with dorm prices","money","safety"],"gm":[3 hidden gems: ["Place","why"]],"sp":[3 best splurges: ["What","$price","why"]],"sv":["Skip ...","Skip ..."],"src":[up to 4 pages you used: ["title","https url"]]}`,{webSearch:true,cache:{gcTime:864e5}});
+  if(j.error)throw{code:'x',m:`Claude could not match “${v}” to a country. Check the spelling.`};
+  const a12=(x,d)=>Array.isArray(x)&&x.length==12?x.map(y=>Math.round(num(y,-60,130,d))):null,g={n:str(j.n,40),k:/^(peaks|volcano|beach|temple|ruins|city|desert)$/.test(j.k)?j.k:'peaks',ap:str(j.ap,3).toUpperCase(),gw:str(j.gw,40),lat:num(j.lat,-90,90,0),lng:num(j.lng,-180,180,0),adv:num(j.adv,0,4,0),fare:Math.round(num(j.fare,50,6000,0)),from:S.home,c:[num(j.c?.[0],5,400,40),num(j.c?.[1],5,600,80)],arr:str(j.arr,40),hi:a12(j.hi,70),lo:a12(j.lo,50),wet:a12(j.wet,8),cr:/^[123]{12}$/.test(j.cr)?j.cr:'222222222222',wn:str(j.wn),hook:str(j.hook),visa:str(j.visa),
+   st:(Array.isArray(j.st)?j.st:[]).filter(s=>Array.isArray(s)&&Array.isArray(s[6])).slice(0,6).map((s,i)=>[str(s[0],60),num(s[1],1,9,i+1),num(s[2],1,10,2),Math.max(num(s[2],1,10,2),num(s[3],1,14,4)),str(s[4],160),num(s[5],0,900,15),s[6].slice(0,5).map(x=>str(x,260))]),lg:(j.lg||[]).slice(0,5).map(x=>str(x)),gm:(j.gm||[]).slice(0,4).map(x=>[str(x?.[0],70),str(x?.[1])]),sp:(j.sp||[]).slice(0,4).map(x=>[str(x?.[0],70),str(x?.[1],50),str(x?.[2])]),sv:(j.sv||[]).slice(0,3).map(x=>str(x)),src:(j.src||[]).filter(x=>/^https:\/\//.test(x?.[1])).slice(0,4).map(x=>[str(x[0],80),str(x[1],500)])};
+  const id=str(j.id,3).toUpperCase();if(!/^[A-Z]{3}$/.test(id)||!/^[A-Z]{3}$/.test(g.ap)||!g.st.length||!g.hi||!g.lo||!g.wet||!g.fare)throw{code:'x',m:'The research came back incomplete. Try adding it again.'};
+  if(!G[id]){G[id]=g;const mine=store('mine')||{};mine[id]=g;store('mine',mine);lists()}if(!S.C.includes(id))S.C.push(id);if(S.C.length>5)S.C.shift();pick=id;$('#cin').value='';draw();$('#msg').textContent=`${G[id].n} is in. Claude wrote it just now from a web search.`}
+ catch(e){$('#msg').textContent=e.m||FAIL[e.code]||'The research did not finish. Try adding it again.'}
+ busy=false;$('#cadd').disabled=false}
+async function check(b){if(busy)return;busy=true;b.disabled=true;const L=$('#live');L.innerHTML='<div>Thinking...</div>';const o=L.firstChild,C=cur.C.map(c=>G[c].n).join(', ');
+ try{const r=await sample(`A US citizen is backpacking in ${C}, flying from ${S.home}, ${S.d} to ${S.r}. Today is ${iso(new Date())}. Search the web for what is current. In at most 6 short plain-text bullets starting with "- " (no markdown, no URLs), cover: what people are paying for flights around those dates and any sale, changes to entry rules, safety alerts or strikes, closures, weather trouble, and events that raise prices. Skip anything you could not confirm, and say so if you found no fare. Give dates for news.`,{webSearch:true,onText:({text})=>{o.textContent=text}});
+  if(!L.contains(o))return;o.textContent=r.text;const U=(r.sources||[]).filter(s=>/^https?:\/\//.test(s.url)).slice(0,8);if(U.length){const u=document.createElement('ul');for(const s of U){const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent=s.title||s.url;const l=document.createElement('li');l.append(a);u.append(l)}L.append(u)}}
+ catch(e){o.textContent=e.text||FAIL[e.code]||'The check did not finish. Try again in a minute.'}
+ finally{busy=false;b.disabled=false}}
+function city(v){const q=fold(v),U=v.trim().toUpperCase();if(!q)return;let c=CITY.find(c=>fold(c[0])==q)||(AIR[U]?[AIR[U][0],U]:0)||CITY.find(c=>fold(c[0]).startsWith(q));if(!c){$('#msg').textContent='We do not know that city. Try a bigger one nearby or a three-letter airport code.';return}
+ const P=c[1].split(' '),R=P.filter(a=>F[a]);S.town=c[0];S.home=R.sort((a,b)=>Object.keys(F[b]).length-Object.keys(F[a]).length)[0]||P[0];if(P[0]!=S.home&&F[P[0]])S.home=P[0];pick=null;ui();draw()}
+function lists(){$('#cl').innerHTML=Object.keys(G).map(c=>`<option value="${esc(G[c].n)}">`).join('')}
+const choose=c=>{if(!G[c])return;if(S.mode=='all'){if(!S.C.includes(c))S.C.push(c);if(S.C.length>5)S.C.shift()}else{if(!S.C.includes(c)){S.C.push(c);if(S.C.length>5)S.C.shift()}pick=c}draw()};
+let F0;
+Promise.all(['guide','fares','airports','world'].map(f=>fetch(f+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()}))).then(([g,f,a,w])=>{G=g.G;H=g.H;EV=g.EV;F0=f;F=f.F;AIR=a.AIR;CITY=a.CITY;shapes=topojson.feature(w,w.objects.countries).features;
+ const mine=store('mine')||{};for(const k in mine)if(!G[k]&&mine[k].st&&mine[k].hi)G[k]=mine[k];
+ const o=store('trip');if(o)S={...S,...o};S.C=S.C.filter(c=>G[c]);if(!S.C.length)S.C=['GTM','COL','THA'];if(!AIR[S.home]){S.home='SFO';S.town='San Francisco, CA'}
+ const t=iso(new Date());if(!S.d||S.d<=t){const n=S.d&&S.r&&N()>2?N():14;S.d=plus(t,56);S.r=plus(S.d,n)}
+ lists();$('#cities').innerHTML=CITY.map(c=>`<option value="${esc(c[0])}">`).join('');ui();draw();
+ const ro=new ResizeObserver(()=>map());ro.observe($('#map'));
+ const go=()=>{const el=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()};go()}).catch(e=>{console.error(e);$('#ttl').textContent='The guide did not load';$('#lead').textContent='Reload the page to try again.'});
+$('#city').onchange=e=>city(e.target.value);$('#city').onfocus=e=>e.target.select();
+for(const k of['d','r'])$('#'+k).onchange=e=>{const n=N();S[k]=e.target.value;if(k=='d'&&S.d&&S.r<=S.d){S.r=plus(S.d,n>2?n:14);$('#r').value=S.r}if(S.mode=='best')pick=null;draw()};
+$('#bud').oninput=e=>{S.bud=Math.max(0,+e.target.value||0);draw()};$('#mil').onchange=e=>{S.mil=e.target.checked;ui();store('trip',S)};
+$('#cadd').onclick=()=>add($('#cin').value);$('#cin').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();add(e.target.value)}};
+$('#mode').onclick=e=>{const b=e.target.closest('button');if(b){S.mode=b.dataset.v;pick=null;ui();draw()}};$('#style').onclick=e=>{const b=e.target.closest('button');if(b){S.sty=+b.dataset.v;ui();draw()}};
+document.addEventListener('click',e=>{const x=e.target.closest('[data-x],[data-p],[data-c],#ask');if(!x)return;if(x.id=='ask')return check(x);
+ if(x.dataset.x){S.C=S.C.filter(c=>c!=x.dataset.x);pick=null;return draw()}
+ if(x.dataset.c){const c=x.dataset.c;if(S.C.includes(c)&&S.C.length>1){S.C=S.C.filter(y=>y!=c);pick=null;draw()}else choose(c);return}
+ choose(x.dataset.p);if(!x.classList.contains('pol'))$('#ttl').scrollIntoView({block:'center'})});
+document.addEventListener('change',e=>{const k=e.target.dataset.k;if(k){const o=store(k)||{};o[e.target.dataset.t]=e.target.checked;store(k,o)}});
+$('#copy').onclick=async()=>{const b=$('#copy');let k=false;try{await navigator.clipboard.writeText(txt);k=true}catch{const t=document.createElement('textarea');t.value=txt;t.style.cssText='position:fixed;opacity:0';document.body.append(t);t.select();try{k=document.execCommand('copy')}catch{}t.remove()}b.textContent=k?'Copied':'Copy failed';setTimeout(()=>b.textContent='Copy itinerary',1800)};
+(async()=>{try{sample=window.claude?await claude.use('sample'):null;if(sample){const l=await sample.limits().catch(()=>null);canWeb=!!l?.webSearch;if($('#ask'))$('#ask').hidden=!canWeb}}catch{}})();
+}</script></body></html>
